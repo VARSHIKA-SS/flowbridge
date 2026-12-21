@@ -11,11 +11,11 @@ import org.springframework.web.bind.annotation.GetMapping;
 public class HealthController {
 @GetMapping("/health")
 public ApiResponse checkHealth() {
-	Map<String, String> healthData= Map.of("status","UP","applicatio","FLOWBRIDGE");
+	Map<String, String> healthData= Map.of("status","UP","application","FLOWBRIDGE");
 	
 	return new ApiResponse(
 	true,
-	"Health check succesful",
+	"Health check successful",
 	healthData
 );
 }
